@@ -10,6 +10,14 @@
 
 </div>
 
+<p align="center">
+  <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/ai-chat-api-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/ai-chat-api-light.svg" />
+      <img alt="ai-chat-api — adaptive editorial SVG plate" src="./assets/ai-chat-api-light.svg" width="100%" />
+    </picture>
+</p>
+
 ---
 
 ## Features
